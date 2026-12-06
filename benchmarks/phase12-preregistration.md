@@ -3,7 +3,7 @@
 Committed on 2026-11-26, **before** any Phase 12 code.
 `git log -- benchmarks/phase12-preregistration.md` shows the order.
 
-Phase 12 publishes **no measured benchmark number**. The user chose
+Phase 12 publishes **no measured benchmark number**. I chose
 correctness tests only. What is pre-registered here is:
 - the behaviour;
 - the exact tests that must exist and pass in CI before the phase counts
