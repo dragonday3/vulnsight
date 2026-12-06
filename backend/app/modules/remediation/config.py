@@ -1,4 +1,4 @@
-"""Remediation SLA policy (Phase 11). Chosen by the user on 2026-11-25 and
+"""Remediation SLA policy (Phase 11). Chosen on 2026-11-25 and
 pre-registered in benchmarks/phase11-preregistration.md."""
 
 # Days from first sighting to the remediation deadline, by severity.
